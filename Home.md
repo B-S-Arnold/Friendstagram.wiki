@@ -11,4 +11,4 @@ List of Friendstagram's usable features
 ## [User Stories ](https://github.com/powerwild/Friendstagram/wiki/User-Stories)
 How users will interact with Friendstagram
 
-## [Wireframe ](https://github.com/powerwild/Friendstagram/wiki/Wireframe)
+## [Wireframes ](https://github.com/powerwild/Friendstagram/wiki/Wireframes)
