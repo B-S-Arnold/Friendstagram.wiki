@@ -29,9 +29,9 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| content | text | not null |
-| imageId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
+| imageId | integer | not null, foreign key |
+| content | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
