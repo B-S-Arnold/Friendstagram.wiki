@@ -1,1 +1,53 @@
-db schema
+# Users
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | int | not null, primary key |
+| email | string | not null, unique |
+| username | string | not null, unique |
+| fullName | string | not null |
+| hashedPassword | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+# Images
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | int | not null, primary key |
+| userId | int| not null, foreign key |
+| picture | string | not null |
+| caption | text | not null |
+| edited | boolean | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* userId references **users** table
+
+# Comments
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | int | not null, primary key |
+| content | text | not null |
+| imageId | integer | not null, foreign key |
+| userId | integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* userId references **users** table
+* imageId references **images** table
+
+
+# Likes
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | integer | not null, primary key |
+| userId | integer | not null, foreign key |
+| imageId | integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* userId references **users** table
+* imageId references **images** table
