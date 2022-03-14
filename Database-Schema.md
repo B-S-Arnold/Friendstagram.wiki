@@ -5,8 +5,8 @@
 | id | int | not null, primary key |
 | email | string | not null, unique |
 | username | string | not null, unique |
-| fullName | string | not null |
-| hashedPassword | string | not null |
+| fullname | string | not null |
+| hashpass | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
