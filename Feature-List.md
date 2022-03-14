@@ -12,7 +12,7 @@
 
 ### Comments
  * A logged in user can make comments on an image (CREATE)
- * A logged in user can view all comments on an image(READ)
+ * A logged in user can view all comments on an image (READ)
  * A logged in user can edit their comments (UPDATE)
  * A logged in user can delete their comments (DESTROY)
  * A logged in user can delete the comments on their images (DESTROY)
