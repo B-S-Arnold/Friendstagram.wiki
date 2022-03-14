@@ -18,7 +18,7 @@
  * A logged in user can delete the comments on their images (DESTROY)
 
 ### Likes
- * A logged in user can like an image (create)
- * A logged in user can unlike an image (destroy)
- * A logged in user can view how many likes of an image (read)
- * A logged in user can view their like status of an image (read)
+ * A logged in user can like an image (CREATE)
+ * A logged in user can unlike an image (DESTROY)
+ * A logged in user can view how many likes of an image (READ)
+ * A logged in user can view their like status of an image (READ)
