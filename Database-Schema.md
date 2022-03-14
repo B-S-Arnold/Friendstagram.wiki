@@ -4,9 +4,9 @@
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
 | email | string | not null, unique |
-| username | string | not null, unique |
-| fullname | string | not null |
-| hashpass | string | not null |
+| user_name | string | not null, unique |
+| full_name | string | not null |
+| hashed_password | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
