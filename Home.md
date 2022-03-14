@@ -8,7 +8,7 @@ The layout of the database
 ## [Feature List ](https://github.com/powerwild/Friendstagram/wiki/Feature-List)
 List of Friendstagram's usable features
 
-## [User Stories ](https://github.com/powerwild/deVelp/wiki/User-Stories)
+## [User Stories ](https://github.com/powerwild/Friendstagram/wiki/User-Stories)
 How users will interact with Friendstagram
 
-## [Wireframes ](https://github.com/powerwild/deVelp/wiki/Wireframes)
+## [Wireframes ](https://github.com/powerwild/Friendstagram/wiki/Wireframes)
