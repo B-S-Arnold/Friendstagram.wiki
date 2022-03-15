@@ -11,41 +11,41 @@
 | user_name | string | not null, unique |
 | full_name | string | not null |
 | hashed_password | string | not null |
-| profileImageId | int |  |
+| profile_image_id | int |  |
 | bio | text |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* profileImageId references **images** table
+* profile_image_id references **images** table
 
 # Images
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| userId | int| not null, foreign key |
+| user_id | int| not null, foreign key |
 | picture | string | not null |
 | caption | text |  |
 | edited | boolean | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* userId references **users** table
+* user_id references **users** table
 
 # Comments
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| userId | integer | not null, foreign key |
-| imageId | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| image_id | integer | not null, foreign key |
 | content | text | not null |
 | edited | boolean | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* userId references **users** table
-* imageId references **images** table
+* user_id references **users** table
+* image_id references **images** table
 
 
 # Likes
@@ -53,10 +53,10 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
-| userId | integer | not null, foreign key |
-| imageId | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| image_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* userId references **users** table
-* imageId references **images** table
+* user_id references **users** table
+* image_id references **images** table
