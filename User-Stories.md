@@ -1,13 +1,19 @@
 ### Users
-* As an unregistered,
+* As an unregistered, unauthenticated user
+ * I would like to be able to sign up from the splash page
+  * So that I may become registered and authenticated and have access to features
+* As a registered, unauthenticated user
+ * I would like to be able to log in from the splash page
+  * So that I may become authenticated and have access to features
+* As a registered authenticated user
+ * I would like to have access to all of the site's features and navigate the site
+ * I would like to be able to log out from the navigation bar
+  * So that I will no longer be authenticated on my local machine
 
 
-### Developer Profile
+### Images
 _**Create**_
-* As a logged in user I want to be able to create a developer profile
-  * So that I can add my information and be listed as a developer
-      * So that my developer page will be viewable and reviewable by other logged in users
-
+* As a logged in user I want to be able to 
 _**Read**_
 * As a logged in user:
   * I would like to be able to view all developers:
