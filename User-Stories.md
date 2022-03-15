@@ -13,21 +13,51 @@
 
 ### Images
 _**Create**_
-* As a logged in user I want to be able to 
+* As a logged in user I want to be able to post an image with a caption
+  * So that other users can view my posts from their feed or my user page
 _**Read**_
-* As a logged in user:
-  * I would like to be able to view all developers:
-    * So that I may view their information, reviews, and ratings
-* As a logged in developer:
-  * I would like to be able to view my developer page
-    * So that I can view my information, reviews, and rating
+* As a logged in user I want to be able to view the feed on the home page
+  * So that I can see the posts from all users, updated in reverse chronological order (newest first)
+* As a logged in user I want to be able to view the user page of other users
+  * So that I can view all posts from a particular user, updated in reverse chronological order (newest first)
+* As a logged in user I want to be able to view my user page
+  * So that I can view all of my posts, updated in reverse chronological order (newest first)
     
 _**Update**_
-* As a logged in developer:
-  * I would like to be able to update my information by clicking the edit button located on my profile:
-   * So that my updated information will be displayed to other users
+* As a logged in user I want to be able to edit the caption of my post
+  * So that the new caption will be updated for all users to see, with a tag saying "edited"
 
 _**Destroy**_
-* As a logged in developer:
-  * I would like to be able to delete my developer profile by clicking the delete button located on my profile:
-   * So that I will no longer be listed as a viewable/searchable developer
+* As a logged in user I want to be able to delete my post
+  * So that my post will no longer be displayed for all users to see
+
+### Comments
+_**Create**_
+* As a logged in user I want to be able to comment on any image
+  * So that other users can view my comments to the image
+
+_**Read**_
+* As a logged in user I want to be able to view all comments of all images
+    
+_**Update**_
+* As a logged in user I want to be able to edit my comment on an image
+  * So that the new comment will be updated for all users to see, with a tag saying "edited"
+
+_**Destroy**_
+* As a logged in user I want to be able to delete my comment on an image
+  * So that my comment will no longer be displayed for all users to see
+
+### Comments
+_**Create**_
+* As a logged in user I want to be able to like an image
+ * So that the number of likes on an image increases by one
+   * And the like button changes to display that I have liked it
+
+_**Read**_
+* As a logged in user I want to be able to view how many likes an image has
+* As a logged in user I want to be able to view whether or not I have liked an image
+
+_**Destroy**_
+* As a logged in user I want to be able to unlike an image
+  * So that the number of likes on an image decreases by one
+    * And the like button changes to display that I have not liked it
