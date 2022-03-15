@@ -12,3 +12,4 @@ List of Friendstagram's usable features
 How users will interact with Friendstagram
 
 ## [Wireframes ](https://github.com/B-S-Arnold/Friendstagram/wiki/Wireframes)
+The blueprint for Friendstagram
