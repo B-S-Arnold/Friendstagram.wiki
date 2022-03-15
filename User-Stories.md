@@ -1,4 +1,4 @@
-### Users
+## Users
 * As an unregistered, unauthenticated user
   * I would like to be able to sign up from the splash page
     * So that I may become registered and authenticated and have access to features
@@ -11,10 +11,11 @@
     * So that I will no longer be authenticated on my local machine
 
 
-### Images
+## Images
 _**Create**_
 * As a logged in user I want to be able to post an image with a caption
   * So that other users can view my posts from their feed or my user page
+
 _**Read**_
 * As a logged in user I want to be able to view the feed on the home page
   * So that I can see the posts from all users, updated in reverse chronological order (newest first)
@@ -31,7 +32,7 @@ _**Destroy**_
 * As a logged in user I want to be able to delete my post
   * So that my post will no longer be displayed for all users to see
 
-### Comments
+## Comments
 _**Create**_
 * As a logged in user I want to be able to comment on any image
   * So that other users can view my comments to the image
@@ -47,7 +48,7 @@ _**Destroy**_
 * As a logged in user I want to be able to delete my comment on an image
   * So that my comment will no longer be displayed for all users to see
 
-### Comments
+## Likes
 _**Create**_
 * As a logged in user I want to be able to like an image
  * So that the number of likes on an image increases by one
