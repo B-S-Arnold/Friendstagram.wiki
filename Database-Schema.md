@@ -17,7 +17,7 @@
 | id | int | not null, primary key |
 | userId | int| not null, foreign key |
 | picture | string | not null |
-| caption | text | not null |
+| caption | text |  |
 | edited | boolean | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -32,6 +32,7 @@
 | userId | integer | not null, foreign key |
 | imageId | integer | not null, foreign key |
 | content | text | not null |
+| edited | boolean | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
