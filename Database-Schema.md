@@ -26,7 +26,7 @@
 | user_id | int| not null, foreign key |
 | picture | string | not null |
 | caption | text |  |
-| edited | boolean | not null |
+| edited | boolean |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -40,7 +40,7 @@
 | user_id | integer | not null, foreign key |
 | image_id | integer | not null, foreign key |
 | content | text | not null |
-| edited | boolean | not null |
+| edited | boolean |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
