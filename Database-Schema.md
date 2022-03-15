@@ -10,10 +10,12 @@
 | user_name | string | not null, unique |
 | full_name | string | not null |
 | hashed_password | string | not null |
-| profile_pic | int |  |
+| profile_imageId | int |  |
 | bio | text |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* profile_picId references **images** table
 
 # Images
 
