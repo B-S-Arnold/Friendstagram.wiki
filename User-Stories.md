@@ -1,10 +1,10 @@
 ### Users
 * As an unregistered, unauthenticated user
   * I would like to be able to sign up from the splash page
-   * So that I may become registered and authenticated and have access to features
+    * So that I may become registered and authenticated and have access to features
 * As a registered, unauthenticated user
   * I would like to be able to log in from the splash page
-   * So that I may become authenticated and have access to features
+    * So that I may become authenticated and have access to features
 * As a registered authenticated user
   * I would like to have access to all of the site's features and navigate the site
   * I would like to be able to log out from the navigation bar
